@@ -1,0 +1,30 @@
+# --- Web framework ---
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+
+# --- Database ---
+sqlalchemy>=2.0,<3.0
+
+# --- Validation / serialization ---
+pydantic>=2.7,<3.0
+email-validator>=2.1
+
+# --- HTTP client ---
+httpx>=0.27
+
+# --- Data ---
+pandas>=2.2
+
+# --- Environment ---
+python-dotenv>=1.0
+
+# --- File uploads ---
+python-multipart>=0.0.9
+
+# --- Gmail API + OAuth 2.0 ---
+google-api-python-client>=2.130
+google-auth>=2.29
+google-auth-oauthlib>=1.2
+
+# --- Testing ---
+pytest>=8.0
